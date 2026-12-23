@@ -1,0 +1,121 @@
+id,reponse,theme,sentiment
+1,Le transport vers la ville est devenu trop long et trop coûteux,routes,negatif
+2,"Les femmes sont maintenant membres du bureau, c'est une belle avancée",gouvernance,positif
+3,L'infirmier explique bien le traitement et il est patient avec nous,sante,positif
+4,Les acheteurs trichent sur la balance et on ne peut rien dire,revenus,negatif
+5,"Le forage promis n'a jamais été creusé, on est déçus",eau,negatif
+6,"La cantine scolaire encourage les enfants à venir en classe, c'est excellent",ecole,positif
+7,Le pont est cassé et il faut faire un grand détour,routes,negatif
+8,L'éclairage de la voie principale nous rassure le soir,routes,positif
+9,La formation du comité de gestion a été très enrichissante,gouvernance,positif
+10,La pompe du village est en panne depuis trois mois et personne ne vient la réparer,eau,negatif
+11,"On marche encore plus d'une heure pour chercher de l'eau, c'est trop dur pour les femmes",eau,negatif
+12,Grâce au soutien scolaire mon fils a réussi son examen,ecole,positif
+13,La bibliothèque de l'école plaît beaucoup aux enfants,ecole,positif
+14,La machine à râper le manioc est tombée en panne au bout d'un mois,revenus,negatif
+15,"Il y a plus de cent élèves dans une seule classe, les enfants n'apprennent rien",ecole,negatif
+16,"Le puits réhabilité donne de l'eau même en saison sèche, bravo",eau,positif
+17,Le toit de l'école s'envole à chaque pluie,ecole,negatif
+18,"L'eau du robinet est claire et elle coule tous les jours, nous sommes très contents",eau,positif
+19,On attend des heures avant de voir le docteur,sante,negatif
+20,La liste des bénéficiaires a été modifiée sans explication,gouvernance,negatif
+21,La route est bien entretenue par les jeunes du village,routes,positif
+22,Les travaux de la voirie ont été rapides et bien faits,routes,positif
+23,La consultation coûte trop cher pour nous,sante,negatif
+24,Les responsables viennent seulement pour prendre des photos,gouvernance,negatif
+25,Les livres distribués ne correspondent pas au programme,ecole,negatif
+26,"Les kits scolaires sont arrivés trop tard, l'année était déjà finie",ecole,negatif
+27,"Les semences distribuées n'ont pas poussé, on a perdu la saison",revenus,negatif
+28,"Grâce au projet j'ai pu acheter un terrain, je remercie tout le monde",revenus,positif
+29,"Le comité présente ses comptes chaque mois, nous avons confiance",gouvernance,positif
+30,Les consultations prénatales gratuites aident énormément les femmes enceintes,sante,positif
+31,Le chef de projet ne nous a jamais consultés avant de décider,gouvernance,negatif
+32,L'eau du puits a un mauvais goût et les enfants tombent malades,eau,negatif
+33,La formation des enseignants a vraiment amélioré les cours,ecole,positif
+34,La cantine a fermé et les enfants restent avec la faim,ecole,negatif
+35,"Le mécanisme de plainte fonctionne, mon problème a été réglé rapidement",gouvernance,positif
+36,Les nouvelles salles de classe sont belles et bien équipées,ecole,positif
+37,"Le nouveau forage a changé notre vie, l'eau est propre et tout près",eau,positif
+38,La poussière de la route rend les gens malades,routes,negatif
+39,La nouvelle maternité est propre et les sages-femmes sont accueillantes,sante,positif
+40,"Il y a beaucoup d'accidents au carrefour, rien n'est signalé",routes,negatif
+41,Les réunions sont régulières et tout le monde peut parler librement,gouvernance,positif
+42,La campagne de dépistage a été bien organisée,sante,positif
+43,Le dos d'âne devant l'école protège bien les enfants,routes,positif
+44,"L'engrais est arrivé après la période de culture, ça n'a servi à rien",revenus,negatif
+45,L'infirmier est souvent absent et on repart sans soins,sante,negatif
+46,"Mon enfant a été vacciné gratuitement, je suis très satisfaite",sante,positif
+47,Grâce aux moustiquaires on a beaucoup moins de paludisme à la maison,sante,positif
+48,Les parents participent maintenant aux réunions de l'école et ça marche bien,ecole,positif
+49,"Le dispensaire a maintenant des médicaments, nous sommes soulagés",sante,positif
+50,Le chef du village et le projet travaillent bien ensemble,gouvernance,positif
+51,Le comité ne rend pas compte de l'argent des cotisations,gouvernance,negatif
+52,Les motos-taxis prennent trop cher à cause du mauvais état de la route,routes,negatif
+53,"Les frais d'inscription sont trop élevés, j'ai retiré ma fille",ecole,negatif
+54,Les jeunes formés en mécanique ont trouvé du travail,revenus,positif
+55,Notre groupement n'a jamais reçu le financement promis,revenus,negatif
+56,"Le transport coûte moins cher depuis les travaux, merci",routes,positif
+57,"Nous avons participé au choix des activités, c'est très appréciable",gouvernance,positif
+58,"La formation en élevage de poulets m'a donné un vrai métier, merci",revenus,positif
+59,"La piste est impraticable en saison des pluies, nos récoltes pourrissent au champ",routes,negatif
+60,Mon rendement de cacao a presque doublé grâce aux formations,revenus,positif
+61,Mon enfant n'a pas eu son vaccin car il y avait une rupture de stock,sante,negatif
+62,"Le centre de santé manque de médicaments, on nous envoie toujours à la pharmacie",sante,negatif
+63,Les cours d'alphabétisation se sont arrêtés sans explication,ecole,negatif
+64,Les nouvelles semences de riz donnent une excellente récolte,revenus,positif
+65,"Aucun camion n'accepte de venir jusqu'ici, la route est trop dégradée",routes,negatif
+66,Le dispensaire est fermé la nuit alors que les urgences arrivent la nuit,sante,negatif
+67,Je n'ai pas eu ma prime alors que mon cacao est certifié,revenus,negatif
+68,"Les bénéficiaires ont été choisis par affinité, ce n'est pas juste",gouvernance,negatif
+69,L'équipe du projet écoute bien la communauté et répond à nos questions,gouvernance,positif
+70,"Le collège est trop loin, les filles abandonnent après le CM2",ecole,negatif
+71,"Il n'y a pas d'ambulance, une femme enceinte est décédée en route",sante,negatif
+72,Les femmes gagnent beaucoup de temps grâce à la borne fontaine,eau,positif
+73,"L'accueil à la maternité est mauvais, les sages-femmes crient sur les femmes",sante,negatif
+74,"Le crédit a un taux trop élevé, je suis encore endettée",revenus,negatif
+75,Les conseils sur la nutrition du bébé m'ont vraiment aidée,sante,positif
+76,"Il n'y a pas de marché pour vendre nos légumes, tout se gâte",revenus,negatif
+77,J'ai obtenu un crédit facilement et mon activité grandit,revenus,positif
+78,On est coupés du chef-lieu dès qu'il pleut,routes,negatif
+79,"On a enfin de l'eau potable au quartier, c'est un vrai soulagement",eau,positif
+80,On nous a promis beaucoup de choses et rien n'a été fait,gouvernance,negatif
+81,"Le docteur m'a bien soigné, je le remercie beaucoup",sante,positif
+82,Les séances sur le lavage des mains et l'eau potable étaient très utiles,eau,positif
+83,Le nouveau pont a facilité le transport de nos produits,routes,positif
+84,Pendant la saison sèche le puits tarit et on n'a plus rien à boire,eau,negatif
+85,Le moulin du groupement marche très bien et rapporte de l'argent,revenus,positif
+86,Les bénéficiaires ont été choisis de manière transparente en assemblée,gouvernance,positif
+87,"Le suivi du projet est sérieux, les agents reviennent souvent nous voir",gouvernance,positif
+88,"L'association d'épargne m'a permis d'ouvrir un petit commerce, je suis très contente",revenus,positif
+89,Les camions viennent jusqu'au village et achètent nos récoltes à bon prix,routes,positif
+90,Les femmes du groupement vendent l'attiéké en ville et gagnent bien leur vie,revenus,positif
+91,Les autochtones et les allogènes ne sont pas traités de la même façon,gouvernance,negatif
+92,La prime de certification a payé la scolarité de mes enfants,revenus,positif
+93,"Le prix du cacao est trop bas, on n'arrive pas à nourrir la famille",revenus,negatif
+94,Les agents de santé ne passent plus dans notre campement,sante,negatif
+95,"Les latrines construites sont solides et propres, c'est une très bonne chose",eau,positif
+96,"On arrive maintenant en ville en trente minutes, c'est un grand progrès",routes,positif
+97,"Le projet s'est terminé brusquement, on se sent abandonnés",gouvernance,negatif
+98,Le maître est sérieux et les résultats des élèves ont bien progressé,ecole,positif
+99,"La piste réhabilitée nous permet de vendre au marché de la ville, c'est formidable",routes,positif
+100,Les femmes ne peuvent pas prendre la parole pendant les réunions,gouvernance,negatif
+101,"Les agents de santé communautaires passent chaque semaine, c'est très bien",sante,positif
+102,Le château d'eau fuit et on gaspille beaucoup,eau,negatif
+103,"Ma fille a reçu un kit scolaire complet, merci beaucoup",ecole,positif
+104,Les bourses pour les filles sont une très bonne initiative,ecole,positif
+105,"Depuis l'installation de la pompe les enfants ont moins de diarrhée, on remercie le projet",eau,positif
+106,"Il y a trop de monde à la borne fontaine, on attend toute la matinée",eau,negatif
+107,Les moustiquaires distribuées étaient déjà trouées,sante,negatif
+108,"Le bitumage s'est arrêté à moitié, l'entreprise est partie",routes,negatif
+109,Les latrines sont pleines et personne ne les vide,eau,negatif
+110,"La route bitumée a amené des commerces, nous sommes heureux",routes,positif
+111,"Il n'y a pas de tables-bancs, les élèves s'assoient par terre",ecole,negatif
+112,"Le comité de gestion du point d'eau travaille bien, tout est bien entretenu",eau,positif
+113,Les trous sur la voie abîment nos véhicules,routes,negatif
+114,On a déposé une plainte et personne n'a répondu,gouvernance,negatif
+115,Nous buvons encore l'eau du marigot parce que le robinet ne marche pas,eau,negatif
+116,"Le prix du seau a augmenté, les familles pauvres ne peuvent plus payer",eau,negatif
+117,Les jeunes n'ont pas d'emploi et partent à l'aventure,revenus,negatif
+118,"Les cours d'alphabétisation m'ont appris à lire, je suis fière",ecole,positif
+119,Le château d'eau fonctionne parfaitement depuis un an,eau,positif
+120,L'enseignant est parti depuis octobre et n'a pas été remplacé,ecole,negatif
