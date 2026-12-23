@@ -1,0 +1,28 @@
+{
+  "reponses": 120,
+  "sentiment": {
+    "modele_films_applique_tel_quel": {
+      "exactitude": 0.725,
+      "f1_macro": 0.723
+    },
+    "modele_films_hors_incertains": {
+      "exactitude": 0.843,
+      "f1_macro": 0.837,
+      "part_classee": 0.742
+    },
+    "modele_local_validation_croisee": {
+      "exactitude": 0.733,
+      "f1_macro": 0.733
+    }
+  },
+  "theme": {
+    "lexique": {
+      "exactitude": 0.817,
+      "f1_macro": 0.739
+    },
+    "modele_appris_validation_croisee": {
+      "exactitude": 0.608,
+      "f1_macro": 0.61
+    }
+  }
+}

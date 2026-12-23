@@ -1,0 +1,121 @@
+﻿reponse,theme,sentiment,probabilite_positif
+Le transport vers la ville est devenu trop long et trop coûteux,routes,negatif,0.02
+"Les femmes sont maintenant membres du bureau, c'est une belle avancée",autre,incertain,0.568
+L'infirmier explique bien le traitement et il est patient avec nous,sante,positif,0.768
+Les acheteurs trichent sur la balance et on ne peut rien dire,autre,incertain,0.429
+"Le forage promis n'a jamais été creusé, on est déçus",eau,negatif,0.153
+"La cantine scolaire encourage les enfants à venir en classe, c'est excellent",ecole,positif,0.856
+Le pont est cassé et il faut faire un grand détour,routes,incertain,0.583
+L'éclairage de la voie principale nous rassure le soir,autre,positif,0.657
+La formation du comité de gestion a été très enrichissante,gouvernance,incertain,0.486
+La pompe du village est en panne depuis trois mois et personne ne vient la réparer,eau,negatif,0.237
+"On marche encore plus d'une heure pour chercher de l'eau, c'est trop dur pour les femmes",eau,negatif,0.056
+Grâce au soutien scolaire mon fils a réussi son examen,ecole,positif,0.825
+La bibliothèque de l'école plaît beaucoup aux enfants,ecole,incertain,0.418
+La machine à râper le manioc est tombée en panne au bout d'un mois,autre,negatif,0.142
+"Il y a plus de cent élèves dans une seule classe, les enfants n'apprennent rien",ecole,negatif,0.084
+"Le puits réhabilité donne de l'eau même en saison sèche, bravo",eau,incertain,0.562
+Le toit de l'école s'envole à chaque pluie,ecole,incertain,0.581
+"L'eau du robinet est claire et elle coule tous les jours, nous sommes très contents",eau,positif,0.707
+On attend des heures avant de voir le docteur,sante,incertain,0.541
+La liste des bénéficiaires a été modifiée sans explication,gouvernance,negatif,0.245
+La route est bien entretenue par les jeunes du village,routes,incertain,0.499
+Les travaux de la voirie ont été rapides et bien faits,routes,incertain,0.539
+La consultation coûte trop cher pour nous,sante,negatif,0.16
+Les responsables viennent seulement pour prendre des photos,gouvernance,negatif,0.348
+Les livres distribués ne correspondent pas au programme,ecole,negatif,0.157
+"Les kits scolaires sont arrivés trop tard, l'année était déjà finie",ecole,negatif,0.112
+"Les semences distribuées n'ont pas poussé, on a perdu la saison",revenus,negatif,0.15
+"Grâce au projet j'ai pu acheter un terrain, je remercie tout le monde",autre,positif,0.62
+"Le comité présente ses comptes chaque mois, nous avons confiance",gouvernance,incertain,0.581
+Les consultations prénatales gratuites aident énormément les femmes enceintes,sante,negatif,0.187
+Le chef de projet ne nous a jamais consultés avant de décider,sante,incertain,0.539
+L'eau du puits a un mauvais goût et les enfants tombent malades,eau,negatif,0.008
+La formation des enseignants a vraiment amélioré les cours,ecole,incertain,0.437
+La cantine a fermé et les enfants restent avec la faim,ecole,negatif,0.079
+"Le mécanisme de plainte fonctionne, mon problème a été réglé rapidement",gouvernance,negatif,0.137
+Les nouvelles salles de classe sont belles et bien équipées,ecole,positif,0.845
+"Le nouveau forage a changé notre vie, l'eau est propre et tout près",eau,positif,0.858
+La poussière de la route rend les gens malades,routes,incertain,0.525
+La nouvelle maternité est propre et les sages-femmes sont accueillantes,sante,incertain,0.585
+"Il y a beaucoup d'accidents au carrefour, rien n'est signalé",routes,negatif,0.147
+Les réunions sont régulières et tout le monde peut parler librement,gouvernance,incertain,0.534
+La campagne de dépistage a été bien organisée,autre,incertain,0.477
+Le dos d'âne devant l'école protège bien les enfants,ecole,incertain,0.447
+"L'engrais est arrivé après la période de culture, ça n'a servi à rien",revenus,negatif,0.177
+L'infirmier est souvent absent et on repart sans soins,sante,negatif,0.189
+"Mon enfant a été vacciné gratuitement, je suis très satisfaite",sante,negatif,0.399
+Grâce aux moustiquaires on a beaucoup moins de paludisme à la maison,sante,negatif,0.194
+Les parents participent maintenant aux réunions de l'école et ça marche bien,ecole,positif,0.892
+"Le dispensaire a maintenant des médicaments, nous sommes soulagés",sante,negatif,0.339
+Le chef du village et le projet travaillent bien ensemble,gouvernance,incertain,0.585
+Le comité ne rend pas compte de l'argent des cotisations,gouvernance,negatif,0.207
+Les motos-taxis prennent trop cher à cause du mauvais état de la route,routes,negatif,0.076
+"Les frais d'inscription sont trop élevés, j'ai retiré ma fille",ecole,negatif,0.379
+Les jeunes formés en mécanique ont trouvé du travail,autre,incertain,0.515
+Notre groupement n'a jamais reçu le financement promis,autre,positif,0.649
+"Le transport coûte moins cher depuis les travaux, merci",routes,incertain,0.423
+"Nous avons participé au choix des activités, c'est très appréciable",gouvernance,positif,0.846
+"La formation en élevage de poulets m'a donné un vrai métier, merci",revenus,positif,0.694
+"La piste est impraticable en saison des pluies, nos récoltes pourrissent au champ",routes,positif,0.659
+Mon rendement de cacao a presque doublé grâce aux formations,revenus,positif,0.897
+Mon enfant n'a pas eu son vaccin car il y avait une rupture de stock,sante,negatif,0.292
+"Le centre de santé manque de médicaments, on nous envoie toujours à la pharmacie",sante,negatif,0.099
+Les cours d'alphabétisation se sont arrêtés sans explication,ecole,negatif,0.133
+Les nouvelles semences de riz donnent une excellente récolte,revenus,positif,0.966
+"Aucun camion n'accepte de venir jusqu'ici, la route est trop dégradée",routes,negatif,0.042
+Le dispensaire est fermé la nuit alors que les urgences arrivent la nuit,sante,negatif,0.202
+Je n'ai pas eu ma prime alors que mon cacao est certifié,revenus,negatif,0.102
+"Les bénéficiaires ont été choisis par affinité, ce n'est pas juste",gouvernance,incertain,0.562
+L'équipe du projet écoute bien la communauté et répond à nos questions,autre,positif,0.771
+"Le collège est trop loin, les filles abandonnent après le CM2",ecole,negatif,0.036
+"Il n'y a pas d'ambulance, une femme enceinte est décédée en route",sante,negatif,0.116
+Les femmes gagnent beaucoup de temps grâce à la borne fontaine,eau,incertain,0.43
+"L'accueil à la maternité est mauvais, les sages-femmes crient sur les femmes",sante,negatif,0.009
+"Le crédit a un taux trop élevé, je suis encore endettée",ecole,negatif,0.121
+Les conseils sur la nutrition du bébé m'ont vraiment aidée,sante,negatif,0.216
+"Il n'y a pas de marché pour vendre nos légumes, tout se gâte",revenus,negatif,0.093
+J'ai obtenu un crédit facilement et mon activité grandit,revenus,positif,0.717
+On est coupés du chef-lieu dès qu'il pleut,gouvernance,incertain,0.562
+"On a enfin de l'eau potable au quartier, c'est un vrai soulagement",eau,negatif,0.349
+On nous a promis beaucoup de choses et rien n'a été fait,autre,negatif,0.343
+"Le docteur m'a bien soigné, je le remercie beaucoup",sante,positif,0.954
+Les séances sur le lavage des mains et l'eau potable étaient très utiles,eau,negatif,0.337
+Le nouveau pont a facilité le transport de nos produits,routes,incertain,0.408
+Pendant la saison sèche le puits tarit et on n'a plus rien à boire,eau,negatif,0.105
+Le moulin du groupement marche très bien et rapporte de l'argent,revenus,positif,0.88
+Les bénéficiaires ont été choisis de manière transparente en assemblée,gouvernance,negatif,0.343
+"Le suivi du projet est sérieux, les agents reviennent souvent nous voir",autre,incertain,0.476
+"L'association d'épargne m'a permis d'ouvrir un petit commerce, je suis très contente",revenus,positif,0.653
+Les camions viennent jusqu'au village et achètent nos récoltes à bon prix,revenus,positif,0.891
+Les femmes du groupement vendent l'attiéké en ville et gagnent bien leur vie,autre,positif,0.774
+Les autochtones et les allogènes ne sont pas traités de la même façon,autre,negatif,0.211
+La prime de certification a payé la scolarité de mes enfants,ecole,positif,0.625
+"Le prix du cacao est trop bas, on n'arrive pas à nourrir la famille",revenus,negatif,0.004
+Les agents de santé ne passent plus dans notre campement,sante,negatif,0.346
+"Les latrines construites sont solides et propres, c'est une très bonne chose",eau,positif,0.965
+"On arrive maintenant en ville en trente minutes, c'est un grand progrès",autre,negatif,0.159
+"Le projet s'est terminé brusquement, on se sent abandonnés",autre,negatif,0.212
+Le maître est sérieux et les résultats des élèves ont bien progressé,ecole,positif,0.798
+"La piste réhabilitée nous permet de vendre au marché de la ville, c'est formidable",revenus,positif,0.854
+Les femmes ne peuvent pas prendre la parole pendant les réunions,gouvernance,incertain,0.447
+"Les agents de santé communautaires passent chaque semaine, c'est très bien",sante,positif,0.885
+Le château d'eau fuit et on gaspille beaucoup,eau,incertain,0.42
+"Ma fille a reçu un kit scolaire complet, merci beaucoup",ecole,positif,0.757
+Les bourses pour les filles sont une très bonne initiative,ecole,positif,0.857
+"Depuis l'installation de la pompe les enfants ont moins de diarrhée, on remercie le projet",eau,negatif,0.08
+"Il y a trop de monde à la borne fontaine, on attend toute la matinée",eau,negatif,0.162
+Les moustiquaires distribuées étaient déjà trouées,sante,negatif,0.162
+"Le bitumage s'est arrêté à moitié, l'entreprise est partie",routes,negatif,0.057
+Les latrines sont pleines et personne ne les vide,eau,negatif,0.115
+"La route bitumée a amené des commerces, nous sommes heureux",routes,positif,0.731
+"Il n'y a pas de tables-bancs, les élèves s'assoient par terre",ecole,incertain,0.525
+"Le comité de gestion du point d'eau travaille bien, tout est bien entretenu",eau,incertain,0.574
+Les trous sur la voie abîment nos véhicules,routes,positif,0.711
+On a déposé une plainte et personne n'a répondu,gouvernance,negatif,0.171
+Nous buvons encore l'eau du marigot parce que le robinet ne marche pas,eau,negatif,0.073
+"Le prix du seau a augmenté, les familles pauvres ne peuvent plus payer",eau,negatif,0.073
+Les jeunes n'ont pas d'emploi et partent à l'aventure,revenus,negatif,0.215
+"Les cours d'alphabétisation m'ont appris à lire, je suis fière",ecole,incertain,0.429
+Le château d'eau fonctionne parfaitement depuis un an,eau,positif,0.918
+L'enseignant est parti depuis octobre et n'a pas été remplacé,ecole,negatif,0.204

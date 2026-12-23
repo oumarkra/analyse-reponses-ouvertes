@@ -1,0 +1,6 @@
+{
+  "avis_apprentissage": 160000,
+  "avis_test": 20000,
+  "exactitude": 0.9459,
+  "f1": 0.9438
+}
